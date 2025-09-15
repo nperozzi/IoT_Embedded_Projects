@@ -1,11 +1,11 @@
 
 
-STUTUS = ("Not started", "Ongoing", "Done")
+STATUS = ("Not started", "Ongoing", "Done")
 PRIORITY = ("Low", "Medium", "High")
 
 class Task:
     
-    def __init__(self, name, prio = PRIORITY[1], status = STUTUS[0]):
+    def __init__(self, name, prio = PRIORITY[1], status = STATUS[0]):
         self._name = name
         self._priority = prio
         self._status = status
